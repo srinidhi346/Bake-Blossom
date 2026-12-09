@@ -141,3 +141,17 @@ button:hover {
     background: var(--primary);
     padding: 10px;
 }
+@media (max-width: 600px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    #product-list {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        width: 100%;
+    }
+}
