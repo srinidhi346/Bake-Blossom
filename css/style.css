@@ -155,3 +155,38 @@ button:hover {
         width: 100%;
     }
 }
+#home {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px;
+    gap: 30px;
+}
+
+.intro {
+    width: 45%;
+    text-align: left;
+}
+
+#home img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.shop-btn {
+    display: inline-block;
+    background: var(--primary);
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+    #home {
+        flex-direction: column;
+    }
+
+    .intro, #home img {
+        width: 100%;
+        text-align: center;
+    }
+}
