@@ -70,3 +70,21 @@ img {
 .product:hover {
     background: var(--primary);
 }
+table {
+    width: 80%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid brown;
+    padding: 10px;
+}
+
+th {
+    background: var(--primary);
+}
+
+iframe {
+    border: none;
+}
