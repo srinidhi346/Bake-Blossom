@@ -88,3 +88,30 @@ th {
 iframe {
     border: none;
 }
+form {
+    width: 80%;
+    max-width: 350px;
+    margin: auto;
+    text-align: left;
+}
+
+label {
+    display: block;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+footer {
+    background: var(--primary);
+    text-align: center;
+    padding: 15px;
+}
+
+#back-to-top {
+    display: none;
+}
