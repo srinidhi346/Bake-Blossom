@@ -1,10 +1,10 @@
-# Bake Bliss
+# Bake Blossom
 
 ## Tagline
 Baked with love
 
 ## About
-Bake Bliss is a bakery that sells cakes, cupcakes,
+Bake Blossom is a bakery that sells cakes, cupcakes,
 cookies, brownies and donuts.
 
 ## Target Customers
