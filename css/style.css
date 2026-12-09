@@ -115,3 +115,29 @@ footer {
 #back-to-top {
     display: none;
 }
+body.dark {
+    --primary: #A85D75;
+    --accent: #38262E;
+    --background: #21181D;
+    --text: #FFE4E9;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+button {
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#back-to-top {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    background: var(--primary);
+    padding: 10px;
+}
